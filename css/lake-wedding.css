@@ -472,6 +472,60 @@
 .lake-wedding-portfolio .tiled-gallery {
   max-width: 100%;
 }
+/* Gallerie delle pagine location e dei laghi, da 992px in su. Le righe portano
+   larghezze in pixel calcolate su 1395px: fra 992 e 1539px la galleria è più
+   stretta e la foto di destra restava tagliata. In flex i gruppi si restringono
+   in proporzione alla loro larghezza, quindi le foto di una riga restano alte
+   uguali. Lo stacco di 4px è quello delle gallerie originali del tema. */
+@media only screen and (min-width: 992px) {
+  .lake-wedding-portfolio .tiled-gallery .gallery-row {
+    display: flex;
+    gap: 4px;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .gallery-group {
+    flex: 0 1 auto;
+    min-width: 0;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item,
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item a {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item + .tiled-gallery-item {
+    margin-top: 4px;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  /* Pagine location: i riquadri sono tutti 3:2 o 2:3. Le foto con proporzioni
+     diverse finora venivano deformate per entrarci; ora si ritagliano. */
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width="325"],
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width="326"],
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width="426"],
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width="427"],
+  .location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width="461"] {
+    aspect-ratio: 2 / 3;
+  }
+}
 
 .lake-wedding-page a:focus-visible {
   outline: 2px solid #817561;
