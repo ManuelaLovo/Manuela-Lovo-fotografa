@@ -2420,13 +2420,14 @@ body {
 /* --- Bottoni a filo della home su telefono (Simone, venerdi 27/11/2026): con il testo a 15 px
    «Lo studio fotografico a Briga Novarese »» e gli altri lasciavano la » da sola sotto.
    Ai lati lo spazio dei due bottoni dei laghi della stessa home (1.25em); se il testo
-   non sta su una riga va a capo in due righe pari. --- */
-@media only screen and (max-width: 780px) {
-  .so-widget-sow-button-wire-fbf402bdc8ef .ow-button-base a {
-    padding-left: 1.25em;
-    padding-right: 1.25em;
-    text-wrap: balance;
-  }
+   non sta su una riga va a capo in due righe pari.
+   Da sabato 28/11/2026 vale a tutte le larghezze: da computer, accanto alla foto della
+   porta, «Lo studio fotografico a Briga Novarese »» con 30 px ai lati lasciava la » sotto
+   (Simone). Questi bottoni ci sono solo nella home, italiana e inglese. --- */
+.so-widget-sow-button-wire-fbf402bdc8ef .ow-button-base a {
+  padding-left: 1.25em;
+  padding-right: 1.25em;
+  text-wrap: balance;
 }
 
 /* --- Testo delle pagine a 15 px (Simone, venerdi 27/11/2026): i testi dentro la
