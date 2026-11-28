@@ -1,0 +1,2499 @@
+.contact-section-band {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 50px 0 28px;
+  background-color: #9e937f;
+  text-align: center;
+}
+
+/* Dal 12/11/2026 la fascia e' larga quanto il suo contenitore (che e' gia' a tutta
+   pagina) e non piu' 100vw: 100vw conta anche la barra di scorrimento e faceva
+   sbordare la home di 8px in orizzontale. */
+#pg-7-11 {
+  position: relative;
+  left: 0;
+  width: 100% !important;
+  max-width: none !important;
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+#pg-7-11 > .contact-section-band {
+  width: 100% !important;
+  max-width: none !important;
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+.contact-section-band .contact-section {
+  float: none !important;
+  width: min(100%, 1400px) !important;
+  max-width: 1400px;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  padding: 0 15px;
+  color: #fff;
+}
+
+.contact-section-band .contact-section-title {
+  position: relative;
+  margin: 0;
+  padding-bottom: 24px;
+  color: #fff !important;
+  font-size: 32px !important;
+  font-weight: 300 !important;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.contact-section-band .contact-section-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 50px;
+  height: 1px;
+  margin-left: -25px;
+  background-color: #fff !important;
+}
+
+.contact-section-band .contact-section-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px) minmax(0, 1fr);
+  gap: clamp(32px, 4vw, 60px);
+  align-items: stretch;
+  margin-top: 44px;
+  text-align: left;
+}
+
+.contact-section-band .contact-section-grid > * {
+  min-height: 156px;
+}
+
+.contact-section-band .contact-details {
+  display: grid;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contact-section-band .contact-detail {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 360px;
+  min-width: 0;
+  margin-right: auto;
+  margin-left: auto;
+  padding-bottom: 18px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact-section-band .contact-detail:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: clamp(32px, 4vw, 60px);
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.contact-section-band .contact-detail-icon {
+  display: inline-flex;
+  flex: 0 0 38px;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: #fff;
+}
+
+.contact-section-band .contact-detail-icon svg,
+.contact-section-band .contact-address svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+.contact-section-band .contact-detail-copy {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.contact-section-band .contact-detail-title,
+.contact-section-band .contact-explore-title {
+  margin: 0;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-section-band .contact-address,
+.contact-section-band .contact-explore a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact-section-band .contact-detail-value {
+  overflow-wrap: anywhere;
+  font-size: 16px;
+}
+
+.contact-section-band .contact-map-frame {
+  display: block;
+  width: 100%;
+  height: 120px;
+  border: 0;
+}
+
+.contact-section-band .contact-address {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.contact-section-band .contact-address svg {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+}
+
+.contact-section-band .contact-explore {
+  position: relative;
+}
+
+.contact-section-band .contact-explore-title {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 0;
+  right: 0;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.3;
+  padding-bottom: 10px;
+  text-align: center;
+  transform: translateX(-33px);
+}
+
+.contact-section-band .contact-explore-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 50px;
+  height: 1.5px;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-section-band .contact-explore-list {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  justify-content: center;
+  gap: 6px clamp(28px, 3vw, 52px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-section-band .contact-explore a {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.contact-section-band .contact-detail:hover,
+.contact-section-band .contact-detail:focus,
+.contact-section-band .contact-address:hover,
+.contact-section-band .contact-address:focus,
+.contact-section-band .contact-explore a:hover,
+.contact-section-band .contact-explore a:focus {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.contact-section-band div.contact-detail:hover {
+  color: #fff;
+}
+
+/* Social condivisi: Facebook e Instagram a metà schermo sul lato destro. */
+#social-left.social {
+  position: fixed !important;
+  top: 50% !important;
+  right: 20px !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 9999 !important;
+  display: flex !important;
+  flex-direction: column;
+  gap: 8px;
+  width: 40px !important;
+  height: auto !important;
+  padding: 0 !important;
+  text-align: center;
+  transform: translateY(-50%) !important;
+}
+
+#social-left.social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+/* Footer condiviso: sempre visibile subito dopo il feed Instagram.
+   Dal 16/09/2026 continua la sabbia della sezione contatti: niente piu banda nera,
+   la riga legale (privacy, cookie, preferenze, P. IVA) chiude lo stesso blocco. */
+.site-footer {
+  display: block !important;
+  clear: both;
+  width: 100%;
+}
+
+#colophon.site-footer {
+  padding: 0 15px 34px;
+  background-color: #9e937f;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+}
+
+#colophon.site-footer a {
+  color: #fff;
+}
+
+#colophon.site-footer a:hover,
+#colophon.site-footer a:focus {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media only screen and (max-width: 1100px) {
+  .contact-section-band .contact-section-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 320px) minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .contact-section-band .contact-detail:not(:last-child)::after {
+    left: 28px;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .contact-section-band .contact-section {
+    padding: 0 20px;
+  }
+
+  .contact-section-band .contact-section-title {
+    font-size: 26px !important;
+  }
+
+  .contact-section-band .contact-section-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    margin-top: 36px;
+  }
+
+  .contact-section-band .contact-section-grid > * {
+    min-height: 0;
+  }
+
+  .contact-section-band .contact-details {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, auto);
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .contact-section-band .contact-detail:not(:last-child)::after {
+    left: 0;
+  }
+
+  .contact-section-band .contact-map-frame {
+    height: 180px;
+  }
+
+  .contact-section-band .contact-explore-title {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    margin-bottom: 12px;
+    transform: none;
+  }
+}
+
+@media only screen and (max-width: 420px) {
+  .contact-section-band .contact-explore-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  .contact-section-band .contact-explore-list li {
+    min-width: 0;
+    text-align: center;
+  }
+}
+
+/* Navbar mobile condivisa con la home. Vale fino a 1199 px, come il menu da telefono (ondata 0, mercoledì 25 novembre 2026). */
+@media only screen and (max-width: 1199px) {
+  html.responsive-menu-open,
+  html.responsive-menu-open body {
+    overflow-x: hidden !important;
+  }
+
+  html.responsive-menu-open #responsive-menu-button {
+    position: fixed;
+    right: 20px !important;
+    left: auto !important;
+  }
+}
+
+/* ==========================================================================
+   Piano v5 (2026-11-07) — parti nuove. DESIGN-BRIEF §20, §21 e segnaposto.
+   Le regole sopra questo blocco non si toccano.
+   ========================================================================== */
+
+/* §21 — Sezione contatti sopra il footer (.contatti-cta), rifatta l'11/11/2026 (piano §4.15): una sezione sottile, non una barra, con i caratteri del sito.
+   La foto della sala dello studio è decorativa: sfondo CSS velato (#1c1c1c al 58%), nessun <img>. Occhiello, titolo, riga e bottone hanno gli stessi valori di
+   occhiello e H2 delle pagine rifatte (.lake-wedding-eyebrow, .lake-section-title) e del bottone del sito (.lake-wire-link), qui in versione chiara sulla foto:
+   lake-wedding.css non è caricato su tutte le pagine, per questo i valori sono ripetuti. */
+.contatti-cta {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 52px 20px;
+  background: linear-gradient(rgba(28, 28, 28, 0.58), rgba(28, 28, 28, 0.58)), url("../asset/wp-content/uploads/2018/05/studio-fotografico-manuela-lovo-fotografa-briga-novarese.jpg") center / cover no-repeat;
+  color: #fff;
+  text-align: center;
+}
+
+.cta-contatti-inner {
+  width: min(100%, 880px);
+  margin: 0 auto;
+}
+
+.cta-contatti-occhiello {
+  margin: 0 0 14px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.cta-contatti-frase {
+  margin: 0 0 18px;
+  padding: 0;
+  color: #fff;
+  font-family: inherit;
+  font-size: clamp(27px, 3.2vw, 39px);
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  text-transform: none;
+}
+
+.cta-contatti-riga {
+  margin: 0 0 26px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.cta-contatti-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff !important;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  line-height: 1.45;
+  text-decoration: none !important;
+  text-transform: uppercase;
+  transition: background-color 0.1s ease-out, color 0.1s ease-out;
+}
+
+.cta-contatti-link:hover,
+.cta-contatti-link:focus-visible {
+  background-color: #fff;
+  color: #1c1c1c !important;
+}
+
+.cta-contatti-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+@media only screen and (max-width: 780px) {
+  .contatti-cta {
+    padding: 44px 16px;
+  }
+}
+
+/* §20 — Blocco recensioni Google (.recensioni-google). Schede nell'HTML, scorrimento orizzontale; JS/recensioni.js le fa scorrere piano. */
+.recensioni-google {
+  box-sizing: border-box;
+  width: min(100% - 40px, 1200px);
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 64px) 0;
+  color: #424242;
+}
+
+.recensioni-google-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  margin-bottom: 26px;
+  text-align: center;
+}
+
+.recensioni-google-voto {
+  font-size: clamp(30px, 3.4vw, 42px);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.recensioni-google .recensioni-google-stelle {
+  margin: 0;
+  color: #9e937f;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  line-height: 1;
+}
+
+.recensioni-google-n {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.recensioni-google .recensioni-google-link {
+  color: #817561;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.recensioni-google .recensioni-google-link:hover,
+.recensioni-google .recensioni-google-link:focus-visible {
+  text-decoration: underline;
+}
+
+.recensioni-google .recensioni-google-link:focus-visible,
+.recensioni-google-track:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: 4px;
+}
+
+.recensioni-google-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 2px 2px 14px;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.recensioni-google-card {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 min(86%, 340px);
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 22px 18px;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  background: #fff;
+  scroll-snap-align: start;
+}
+
+.recensioni-google-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.recensioni-google-card p {
+  margin: 0;
+}
+
+.recensioni-google-nome {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.recensioni-google-testo {
+  flex: 1 1 auto;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .recensioni-google-track {
+    scroll-behavior: auto;
+  }
+}
+
+/* Piano v5 — sezione «team» di wedding.html (.wedding-team): titolo come .wedding-locations, testo centrato. */
+.wedding-team p {
+  max-width: 720px;
+  margin: 0 auto 18px;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.wedding-team p:last-child {
+  margin-bottom: 0;
+}
+
+/* Piano v5 — breve descrizione di ogni location nelle pagine dei laghi (.lake-location-blurb). */
+.lake-location-blurb {
+  margin: 6px 0 10px;
+  color: #424242;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Piano v5 — segnaposto delle foto che mancano (.segnaposto-foto): riquadro grigio chiaro, mai un <img>. Si contano con data-segnaposto. */
+.segnaposto-foto {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  background: #f1efeb;
+}
+
+.lake-wedding-hero-media > .segnaposto-foto--hero {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  border: 0;
+  background: #f1efeb;
+}
+
+/* Piano v5 — modulo della pagina Contatti (.modulo-contatti). Proposta mia, da approvare: stile dei campi (DESIGN-BRIEF: «form da definire»). */
+.modulo-contatti {
+  max-width: 640px;
+}
+
+.modulo-contatti label {
+  display: block;
+  margin-bottom: 6px;
+  color: #424242;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.modulo-contatti input[type="text"],
+.modulo-contatti input[type="tel"],
+.modulo-contatti select,
+.modulo-contatti textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(158, 147, 127, 0.6);
+  border-radius: 0;
+  background: #fff;
+  color: #424242;
+  font: inherit;
+  font-size: 15px;
+}
+
+.modulo-contatti input:focus-visible,
+.modulo-contatti textarea:focus-visible,
+.modulo-contatti select:focus-visible,
+.modulo-contatti button:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: 2px;
+}
+
+.modulo-contatti .modulo-contatti-privacy {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.modulo-contatti .modulo-contatti-privacy label {
+  margin: 0;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 400;
+}
+
+.modulo-contatti button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+/* Bottone «Invia»: come i bottoni del sito (.lake-wire-link in lake-wedding.css). Il tema dava ai <button> carattere e angoli del browser e fondo pieno.
+   Quattro stati: riposo (contorno taupe), mouse sopra e fuoco (fondo taupe), disattivato (opacità ridotta). */
+.modulo-contatti button.lake-wire-link {
+  appearance: none;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.modulo-contatti button.lake-wire-link:hover,
+.modulo-contatti button.lake-wire-link:focus-visible {
+  background: #9e937f;
+  color: #fff;
+}
+
+.modulo-contatti button.lake-wire-link[disabled],
+.modulo-contatti button.lake-wire-link[disabled]:hover {
+  background: transparent;
+  color: #817561;
+  cursor: not-allowed;
+}
+
+.contatti-mappa .contact-map-frame {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+}
+
+
+/* Piano v5 (correzione R1, rilievo 2) — il logo parte come segnaposto vuoto, che il browser misura 300x150; a volte la pagina gli lascia
+   quella misura anche dopo che arriva il file vero (123x90): da computer sbordava sotto la testata, su telefono copriva l'hero.
+   Su tutte le pagine e a ogni larghezza il logo resta alla misura del suo file (Simone, venerdì 27 novembre 2026). */
+.site-logo img {
+  width: 123px;
+  height: auto;
+  aspect-ratio: auto 123 / 90;
+}
+
+/* Testata da computer: resta in cima alla pagina e scorre via, come prima. Lo script del vecchio tema prende come punto di partenza la
+   posizione della testata al caricamento: se la pagina si riapriva già scorsa (ricarica a metà home), la testata seguiva fino a quel punto.
+   Sotto i 1025px il tema la mette già ferma (static). (Simone, sabato 28 novembre 2026) */
+@media only screen and (min-width: 1025px) {
+  .site-header:not(.lp-nav-bar) {
+    position: absolute;
+  }
+}
+
+/* FAQ (.faq-item): <details open> in tutto il sito, sempre aperte e non richiudibili (Simone, venerdì 27 novembre 2026). Colori e bordo sono quelli delle schede recensioni (§20). */
+.location-intro-text .faq-item {
+  box-sizing: border-box;
+  margin: 0 0 10px;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  background: #fff;
+  text-align: left;
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  color: #424242;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  list-style: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item .faq-risposta {
+  padding: 0 20px 18px;
+}
+
+.faq-item .faq-risposta p {
+  margin: 0;
+  color: #424242;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.faq-item .faq-risposta p + p {
+  margin-top: 10px;
+}
+
+/* Piano v5 — mobile (780px): le gallerie delle pagine rifatte tornano a ritmo (foto grande, coppia, foto grande) invece di una colonna unica,
+   e i blocchi recensioni e «altre pagine» stanno su una fascia di fondo sabbia a tutta larghezza, così fra testo e foto c'è un cambio di fondo. */
+@media only screen and (max-width: 780px) {
+  .lake-wedding-portfolio .tiled-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .gallery-row,
+  .lake-wedding-portfolio .tiled-gallery .gallery-group {
+    display: contents;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item {
+    min-width: 0;
+    margin: 0 !important;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .gallery-group.images-1 .tiled-gallery-item,
+  .lake-wedding-portfolio .tiled-gallery .gallery-group:not(.images-1) .tiled-gallery-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img {
+    display: block;
+    margin: 0 !important;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .gallery-group:not(.images-1) .tiled-gallery-item:not(:last-child:nth-child(odd)) img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+  }
+
+  .recensioni-google,
+  .location-nearby {
+    background: rgba(158, 147, 127, 0.1);
+    box-shadow: 0 0 0 100vmax rgba(158, 147, 127, 0.1);
+    clip-path: inset(0 -100vmax);
+  }
+
+  .lake-wedding-crosslink + .recensioni-google {
+    background: transparent;
+    box-shadow: none;
+    clip-path: none;
+  }
+}
+
+/* Pagine rifatte sul sistema location (piano §4.19 D1): più foto nella stessa figura dell'editoriale (Express Yourself, Buono regalo, set) restano una sotto l'altra, con uno stacco. */
+.lake-editorial-media .lake-editorial-image + .lake-editorial-image {
+  margin-top: 18px;
+}
+
+/* I bottoni (.lake-wire-link) dentro il testo delle pagine rifatte non prendono la sottolineatura dei link del testo (.lake-editorial-copy a). */
+.lake-editorial-copy a.lake-wire-link {
+  text-decoration: none;
+}
+
+/* Lo studio (piano §4.2, D7): la sezione «Cosa mi distingue» resta nel codice, ma non si vede finché Manuela non manda il testo. Per mostrarla si toglie questa classe. */
+.sezione-in-attesa,
+.lake-wedding-page .sezione-in-attesa {
+  display: none;
+}
+
+/* Home: alternanza testo sinistra / destra (richiesta di Simone, 2026-11-11; home italiana rifatta venerdi' 27 novembre 2026, dopo che li' Wedding e' salito sopra i Laghi).
+   Si invertono le colonne solo da 992px (sotto il testo sta sopra le foto: regola «Home fra 481 e 991px» piu' in basso).
+   Home italiana: Lo studio D, Wedding S, Laghi D, Express S, Famiglia D, Set a tema S, Danza D, Fototessere S, Buono regalo D:
+   si invertono Lo studio (#pg-7-2), Express (#pg-7-3), Danza (#pg-7-6), Fototessere (#pg-7-13) e Buono regalo (#pg-7-14).
+   Home inglese (Laghi ancora prima di Wedding): Lo studio S, Laghi D, Wedding S, Express D, Famiglia S, Set a tema D, Danza S, Fototessere D, Buono regalo S:
+   si invertono Famiglia (#pg-7-5) e Set a tema (#pg-7-7). Se anche la home inglese mette Wedding sopra i Laghi, vale la regola italiana per tutte e due. */
+@media only screen and (min-width: 992px) {
+  html[lang="it"] #pg-7-2 > .panel-row-style,
+  html[lang="it"] #pg-7-3 > .panel-row-style,
+  html[lang="it"] #pg-7-6 > .panel-row-style,
+  html[lang="it"] #pg-7-13 > .panel-row-style,
+  html[lang="it"] #pg-7-14 > .panel-row-style,
+  html[lang="en"] #pg-7-5 > .panel-row-style,
+  html[lang="en"] #pg-7-7 > .panel-row-style {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}
+
+/* Home: blocchi Fototessere (#pg-7-13) e Buono regalo (#pg-7-14), con una foto sola (da che parte sta il testo: la regola dell'alternanza qui sopra).
+   Stesse regole dei blocchi esistenti di style.css (una per id): testo 2/3, foto 1/3. */
+#pg-7-13, #pg-7-14 {
+  margin-right: -15px;
+  margin-bottom: 0;
+  margin-left: -15px;
+}
+
+#pg-7-13 > .panel-row-style > .panel-grid-cell,
+#pg-7-14 > .panel-row-style > .panel-grid-cell {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+#pg-7-13 > .panel-row-style,
+#pg-7-14 > .panel-row-style {
+  padding: 40px;
+}
+
+#pgc-7-13-0, #pgc-7-14-1 {
+  width: 33.3333%;
+}
+
+#pgc-7-13-1, #pgc-7-14-0 {
+  width: 66.6666%;
+}
+
+/* Strada 2 della riga 85.13 (giovedi' 26 novembre 2026): il testo sta in due terzi di riga, ma il paragrafo resta stretto come in Danza,
+   cosi' accanto alla foto sola non resta un terzo vuoto. */
+#panel-7-13-1-0 .siteorigin-widget-tinymce,
+#panel-7-14-0-0 .siteorigin-widget-tinymce {
+  max-width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#panel-7-13-1-0 > .panel-widget-style,
+#panel-7-14-0-0 > .panel-widget-style {
+  padding: 100px 0 0;
+}
+
+#panel-7-13-0-0 > .panel-widget-style,
+#panel-7-14-1-0 > .panel-widget-style {
+  padding: 0;
+}
+
+@media only screen and (max-width: 780px) {
+  #pg-7-13 > .panel-row-style,
+  #pg-7-14 > .panel-row-style {
+    display: flex !important;
+    flex-direction: column;
+  }
+
+  #pgc-7-13-1, #pgc-7-14-0 { order: 1; }
+  #pgc-7-13-0, #pgc-7-14-1 { order: 2; }
+
+  #panel-7-13-1-0 > .panel-widget-style,
+  #panel-7-14-0-0 > .panel-widget-style {
+    padding: 0;
+  }
+}
+
+/* Home, computer: prime tre sezioni (Manuela Lovo #pg-7-2, Laghi #pg-7-12, Wedding #pg-7-4).
+   Il testo resta dentro l'altezza delle foto: via lo spazio sopra il titolo, spazi interni piu' stretti.
+   Manuela Lovo: vedi la nota sotto, alla regola di #pgc-7-2-0. */
+@media only screen and (min-width: 781px) {
+  #pg-7-2 > .panel-row-style {
+    display: flex;
+    align-items: stretch;
+  }
+
+  /* Dal 12/11/2026 (tolto il secondo paragrafo): titolo, sottotitolo, testo e bottone
+     stanno vicini, con gli spazi di Wedding e Laghi, e il gruppo e' centrato in
+     verticale accanto alla foto. Prima erano distribuiti su tutta l'altezza. */
+  #pgc-7-2-0 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  #pgc-7-2-0 .so-widget-sow-button {
+    margin-top: 12px;
+  }
+
+  /* I clearfix della cella e dei contenitori conterebbero come elementi da distanziare. */
+  #pgc-7-2-0::before,
+  #pgc-7-2-0::after,
+  #panel-7-2-0-0::before,
+  #panel-7-2-0-0::after,
+  #panel-7-2-0-0 > .panel-widget-style::before,
+  #panel-7-2-0-0 > .panel-widget-style::after,
+  #panel-7-2-0-0 .so-widget-sow-editor::before,
+  #panel-7-2-0-0 .so-widget-sow-editor::after {
+    content: none;
+  }
+
+  #panel-7-2-0-0,
+  #panel-7-2-0-0 > .panel-widget-style,
+  #panel-7-2-0-0 .so-widget-sow-editor {
+    display: contents;
+  }
+
+  #panel-7-4-0-0 > .panel-widget-style,
+  #panel-7-12-0-0 > .panel-widget-style {
+    padding-top: 0;
+  }
+
+  #panel-7-2-0-0 .widget-title,
+  #panel-7-4-0-0 .widget-title,
+  #panel-7-12-0-0 .widget-title {
+    margin-bottom: 24px;
+  }
+
+  #panel-7-12-0-0 .widget-title {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  #panel-7-2-0-0 .textwidget h3,
+  #panel-7-4-0-0 .textwidget h3,
+  #panel-7-12-0-0 .textwidget h3 {
+    margin: 0 0 16px;
+  }
+
+  #panel-7-12-0-0 .textwidget h3,
+  #panel-7-12-0-0 .textwidget h3 span {
+    font-size: 12px !important;
+    line-height: 1.25 !important;
+  }
+
+  #panel-7-2-0-0 .textwidget p,
+  #panel-7-4-0-0 .textwidget p {
+    margin-bottom: 16px;
+  }
+
+  #panel-7-12-0-0 .home-lake-preferred-locations {
+    padding-top: 20px;
+  }
+}
+
+/* ==========================================================================
+   Correzioni del 2026-11-12 (audit delle pagine nuove). Regole del sito:
+   il testo sta accanto a una foto, in colonna stretta; a tutta larghezza
+   stanno solo FAQ e gallerie; lo spazio segue il contenuto; niente riquadri vuoti.
+   ========================================================================== */
+
+/* --- Colori: come nelle pagine dei laghi ---------------------------------- */
+.wedding-editorial.wedding-editorial,
+.wedding-editorial .lake-story p,
+.wedding-editorial .wedding-team p,
+.wedding-editorial .lake-location-links p {
+  color: #424242;
+}
+
+.wedding-editorial .wedding-locations h2,
+.wedding-editorial .wedding-team h2 {
+  color: #9e937f;
+}
+
+.wedding-editorial .wedding-team p,
+.wedding-editorial .lake-location-links p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lake-wedding-page .lake-editorial-copy a.lake-wire-link,
+.lake-wedding-page .location-nearby-distance a {
+  color: #817561;
+}
+
+.lake-wedding-page .lake-editorial-copy a.lake-wire-link {
+  text-decoration: none;
+}
+
+/* --- Testo accanto alla foto, lati alternati ------------------------------ */
+.lake-wedding-page .lake-wedding-editorial {
+  align-items: center;
+}
+
+.lake-wedding-page .lake-editorial-image {
+  max-height: 620px;
+  object-fit: cover;
+}
+
+@media only screen and (min-width: 781px) {
+  .lake-wedding-page .lake-wedding-editorial--inverso .lake-editorial-media {
+    order: 2;
+  }
+
+  /* Due righe di testo e foto di seguito: uno stacco solo, non due. */
+  .lake-wedding-page .lake-wedding-editorial + .lake-wedding-editorial {
+    padding-top: 0;
+  }
+}
+
+/* Secondo argomento nella stessa colonna: titolo piu' piccolo. */
+.lake-wedding-page .lake-editorial-copy h2.titolo-secondo,
+.lake-wedding-page .lake-editorial-copy p.titolo-secondo {
+  margin-top: 34px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  font-size: clamp(21px, 2vw, 25px);
+}
+
+.lake-wedding-page .lake-editorial-copy h2.titolo-secondo::after,
+.lake-wedding-page .lake-editorial-copy p.titolo-secondo::after {
+  width: 34px;
+}
+
+/* Testo senza foto (quando la foto non c'e' ancora): colonna stretta al centro,
+   con lo spazio di una sezione normale. Le FAQ e le sezioni con mappa restano
+   come sono. */
+.lake-wedding-page .location-intro.testo-solo {
+  padding-top: clamp(28px, 4vw, 44px);
+  padding-bottom: clamp(28px, 4vw, 44px);
+}
+
+.lake-wedding-page .location-intro.testo-solo .location-intro-copy.lake-editorial-copy {
+  max-width: 650px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.lake-wedding-page .location-intro.testo-solo .location-intro-body {
+  gap: 0;
+}
+
+/* Titolo che introduce le sezioni sotto (Express Yourself, «Scopri le varianti»): a sinistra, sul bordo
+   delle foto, e attaccato alla sezione sotto; resta solo il margine sotto del titolo. Simone, venerdi 27 novembre 2026. */
+.lake-wedding-page .location-intro.testo-solo.titolo-gruppo {
+  padding-bottom: 0;
+}
+
+.lake-wedding-page .location-intro.testo-solo.titolo-gruppo .location-intro-copy.lake-editorial-copy {
+  max-width: none;
+  margin-left: 0;
+}
+
+.lake-wedding-page .location-intro.testo-solo.titolo-gruppo .location-intro-body > h2 {
+  text-align: left;
+}
+
+/* La lineetta sotto torna a sinistra, come nella regola di base di lake-wedding.css. */
+.lake-wedding-page .location-intro.testo-solo.titolo-gruppo .location-intro-body > h2::after {
+  left: 0;
+  transform: none;
+}
+
+.lake-wedding-page .location-intro.titolo-gruppo + .lake-wedding-editorial {
+  padding-top: 0;
+}
+
+/* --- Location con descrizione: la foto sta a lato in alto; quando l'elenco e'
+   piu' lungo della foto, continua sotto a tutta larghezza. Nessuna foto scorre. */
+@media only screen and (min-width: 781px) {
+  .lake-wedding-page .lake-location-section,
+  .wedding-editorial .lake-location-section {
+    display: flow-root;
+  }
+
+  .lake-wedding-page .lake-location-media,
+  .wedding-editorial .lake-location-media {
+    float: left;
+    width: 52%;
+    margin: 0 56px 24px 0;
+  }
+
+  .lake-wedding-page .lake-location-section--media-right .lake-location-media,
+  .wedding-editorial .lake-location-section--media-right .lake-location-media {
+    float: right;
+    margin: 0 0 24px 56px;
+  }
+
+  .lake-wedding-page .lake-location-list li,
+  .wedding-editorial .lake-location-list li {
+    display: flow-root;
+  }
+}
+
+/* --- Recensioni: ogni scheda alta quanto il suo testo, testo accorciato --- */
+.recensioni-google .recensioni-google-track {
+  align-items: flex-start;
+  justify-content: safe center;
+}
+
+.recensioni-google .recensioni-google-testo {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+}
+
+/* --- Navbar: sottomenu Famiglia dentro Servizi ---------------------------- */
+/* Il terzo livello si apre di lato, senza coprire le voci sotto. */
+.site-header #mainnav ul li ul li ul.sub-menu {
+  top: 0 !important;
+  left: 100% !important;
+}
+
+.site-header #mainnav ul.sub-menu > li.menu-item-has-children > a::after {
+  content: "\203A";
+  float: right;
+  margin-left: 10px;
+}
+
+
+/* --- Wedding: la galleria aveva righe larghe 1395px in un contenitore piu'
+   stretto e l'ultima foto di ogni riga restava tagliata. Stesse regole delle
+   gallerie dei laghi. ---------------------------------------------------- */
+@media only screen and (min-width: 992px) {
+  #pg-20-2 .tiled-gallery .gallery-row {
+    display: flex;
+    gap: 4px;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  #pg-20-2 .tiled-gallery .gallery-group {
+    flex: 0 1 auto;
+    min-width: 0;
+    height: auto !important;
+  }
+
+  #pg-20-2 .tiled-gallery .tiled-gallery-item,
+  #pg-20-2 .tiled-gallery .tiled-gallery-item a {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  #pg-20-2 .tiled-gallery .tiled-gallery-item + .tiled-gallery-item {
+    margin-top: 4px;
+  }
+
+  #pg-20-2 .tiled-gallery .tiled-gallery-item img {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* --- Home fra 481 e 991px: le foto sono troppo basse per tenere il testo
+   accanto. Il testo va sopra, a tutta larghezza, e le due foto sotto, affiancate (da 481 px: ondata 5, riga 85.11). */
+@media only screen and (min-width: 481px) and (max-width: 991px) {
+  #pg-7-2 > .panel-row-style,
+  #pg-7-12 > .panel-row-style,
+  #pg-7-4 > .panel-row-style,
+  #pg-7-3 > .panel-row-style,
+  #pg-7-5 > .panel-row-style,
+  #pg-7-7 > .panel-row-style,
+  #pg-7-6 > .panel-row-style {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  #pg-7-2 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-12 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-4 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-3 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-5 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-7 > .panel-row-style > .panel-grid-cell:not(:has(img)),
+  #pg-7-6 > .panel-row-style > .panel-grid-cell:not(:has(img)) {
+    order: -1;
+    width: 100%;
+    margin-bottom: 28px;
+  }
+
+  #pg-7-2 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-12 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-4 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-3 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-5 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-7 > .panel-row-style > .panel-grid-cell:has(img),
+  #pg-7-6 > .panel-row-style > .panel-grid-cell:has(img) {
+    width: 50%;
+  }
+
+  #pg-7-2 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-12 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-4 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-3 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-5 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-7 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style,
+  #pg-7-6 > .panel-row-style > .panel-grid-cell:not(:has(img)) .panel-widget-style {
+    padding-top: 0;
+  }
+}
+
+/* --- Pagine dei servizi: la foto non scorre; il testo lungo continua sotto la
+   foto, a tutta larghezza (richiesta di Simone, 12/11/2026, regola del sito). */
+@media only screen and (min-width: 781px) {
+  .pagina-servizio .lake-wedding-editorial:not(.sezione-in-attesa) {
+    display: flow-root;
+  }
+
+  .pagina-servizio .lake-editorial-media {
+    position: static;
+    float: left;
+    width: calc(50% - 36px);
+    margin: 6px 72px 24px 0;
+  }
+
+  .pagina-servizio .lake-wedding-editorial--inverso .lake-editorial-media {
+    float: right;
+    margin: 6px 0 24px 72px;
+  }
+
+  .pagina-servizio .lake-wedding-editorial .lake-editorial-copy {
+    max-width: none;
+  }
+}
+
+/* --- Link ai servizi: una piccola foto per servizio, che sfuma sotto la
+   scritta, cosi' foto e testo fanno un blocco unico; due per riga. Le location
+   vicine restano con l'icona (richiesta di Simone, 12/11/2026). ------------ */
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: stretch;
+  gap: 22px 40px;
+}
+
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) li {
+  margin: 0;
+}
+
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) .location-nearby-card {
+  position: relative;
+  display: block;
+  min-height: 92px;
+  padding: 2px 0 2px 94px;
+}
+
+/* La foto riempie l'altezza della scheda: il testo sta sempre dentro la foto. */
+.location-nearby-foto {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 124px;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to right, #000 30%, transparent 80%);
+  mask-image: linear-gradient(to right, #000 30%, transparent 80%);
+}
+
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) .location-nearby-copy {
+  position: relative;
+  display: block;
+}
+
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) .location-nearby-card .location-nearby-distance {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) li > .location-nearby-distance {
+  margin: 6px 0 0 94px;
+}
+
+@media only screen and (max-width: 780px) {
+  .lake-wedding-page .location-nearby-list:has(.location-nearby-foto) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* --- Recensioni: tutte della stessa misura; il tasto apre la recensione intera
+   sul sito (richiesta di Simone, 12/11/2026). --------------------------------- */
+.recensioni-google .recensioni-google-card {
+  height: 300px;
+}
+
+.recensioni-google .recensioni-google-card .recensioni-google-testo {
+  flex: 0 1 auto;
+  min-height: 0;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+}
+
+
+.recensioni-google-apri {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #817561;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.recensioni-google-apri[hidden] {
+  display: none;
+}
+
+.recensioni-google-apri:hover,
+.recensioni-google-apri:focus-visible {
+  text-decoration: underline;
+}
+
+.recensioni-google-apri:focus-visible,
+.recensioni-google-chiudi:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: 4px;
+}
+
+.recensioni-google-chiudi {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: #817561;
+  cursor: pointer;
+  font-size: 26px;
+  line-height: 1;
+}
+
+/* --- Pagine dei servizi: il testo ha le misure del sito online (13px,
+   interlinea 1.7), non quelle delle pagine dei laghi (16px). Misurato su
+   manuelalovo.it il 12/11/2026: about, home, express-yourself, natale. ---- */
+.pagina-servizio .lake-editorial-copy p,
+.pagina-servizio .lake-editorial-copy li,
+.pagina-servizio .faq-item p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* --- Pagine dei laghi con lo stile originario del sito (prova chiesta da
+   Simone, 12/11/2026). Valori presi dal sito online: titoli maiuscoli e
+   centrati con la riga al centro (32px come nei blocchi della home), testo
+   centrato a 13px con interlinea 1.7 e 20px sotto ogni paragrafo. ---------- */
+.lake-wedding-page[data-lake-page] .lake-editorial-copy h2,
+.lake-wedding-page[data-lake-page] .location-intro-body > h2,
+#wedding-faq-title,
+.lake-wedding-page[data-lake-page] .lake-section-title,
+.recensioni-google > .lake-section-title,
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink h2,
+.lake-wedding-page[data-lake-page] .lake-editorial-copy p.titolo-secondo {
+  font-size: 32px;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.lake-wedding-page[data-lake-page] .lake-editorial-copy h2,
+.lake-wedding-page[data-lake-page] .lake-editorial-copy p.titolo-secondo {
+  margin-bottom: 40px;
+}
+
+.lake-wedding-page[data-lake-page] .lake-editorial-copy h2::after,
+#wedding-faq-title::after,
+.lake-wedding-page[data-lake-page] .lake-editorial-copy p.titolo-secondo::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.lake-wedding-page[data-lake-page] .lake-editorial-copy p {
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.lake-wedding-page[data-lake-page] .lake-editorial-copy p + p {
+  margin-top: 20px;
+}
+
+.lake-wedding-page[data-lake-page] .faq-item p,
+.lake-wedding-page[data-lake-page] .lake-location-blurb {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lake-wedding-page[data-lake-page] .faq-item p {
+  text-align: left;
+}
+
+/* --- Pagine dei servizi con lo stile originario del sito (12/11/2026):
+   titoli maiuscoli e centrati con la riga al centro, testo centrato. Stessi
+   valori dei laghi qui sopra, per avere un solo stile su tutto il sito. ---- */
+.pagina-servizio .lake-editorial-copy h2,
+.pagina-servizio .location-intro-body > h2,
+.pagina-servizio .lake-editorial-copy p.titolo-secondo {
+  font-size: 32px;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pagina-servizio .lake-editorial-copy h2,
+.pagina-servizio .lake-editorial-copy p.titolo-secondo {
+  margin-bottom: 40px;
+}
+
+.pagina-servizio .lake-editorial-copy h2::after,
+.pagina-servizio .lake-editorial-copy p.titolo-secondo::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.pagina-servizio .lake-editorial-copy h2.titolo-secondo,
+.pagina-servizio .lake-editorial-copy p.titolo-secondo {
+  margin-top: 36px;
+  margin-bottom: 26px;
+  font-size: 20px;
+}
+
+.pagina-servizio .lake-editorial-copy p {
+  text-align: center;
+}
+
+.pagina-servizio .lake-editorial-copy p + p {
+  margin-top: 20px;
+}
+
+.pagina-servizio .lake-editorial-copy ul,
+.pagina-servizio .lake-editorial-copy ol,
+.pagina-servizio .faq-item p {
+  text-align: left;
+}
+
+/* Il titolo occupa solo lo spazio accanto alla foto, cosi' la riga sottile
+   resta centrata sotto il titolo e non sotto l'intera riga. */
+@media only screen and (min-width: 781px) {
+  .pagina-servizio .lake-wedding-editorial .lake-editorial-copy h2,
+.pagina-servizio .lake-wedding-editorial .lake-editorial-copy p.titolo-secondo {
+    display: flow-root;
+  }
+}
+
+/* --- Pagine dei servizi: quando il testo sta nell'altezza della foto (o la
+   supera di poco) resta centrato accanto alla foto, come nei blocchi della
+   home. Va sotto la foto solo quando e' molto piu' lungo (righe senza questa
+   classe). La classe la mette lo script di costruzione, misurando a 1280px. */
+@media only screen and (min-width: 781px) {
+  .pagina-servizio .lake-wedding-editorial.riga-centrata {
+    display: grid;
+    align-items: center;
+  }
+
+  .pagina-servizio .lake-wedding-editorial.riga-centrata .lake-editorial-media {
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* --- Recensioni come sugli altri siti (richiesta di Simone, 12/11/2026):
+   schede basse, tutte alte quanto la piu' lunga della fila, senza barra di
+   scorrimento. Il testo lungo resta accorciato, con il tasto "Leggi tutta". */
+.recensioni-google .recensioni-google-track {
+  align-items: stretch;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.recensioni-google .recensioni-google-track::-webkit-scrollbar {
+  display: none;
+}
+
+.recensioni-google .recensioni-google-card {
+  height: auto;
+  gap: 8px;
+  padding: 16px 18px 14px;
+}
+
+.recensioni-google .recensioni-google-card .recensioni-google-testo {
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+/* --- Link ai servizi: una freccia dopo il nome dice che si apre la pagina. */
+.lake-wedding-page .location-nearby-list:has(.location-nearby-foto) .location-nearby-name::after {
+  content: " \2192";
+  color: #817561;
+}
+
+/* --- Recensioni come sul sito Di Nucci (Simone, 12/11/2026): scheda bassa,
+   testo su due righe con i tre puntini, si apre solo al clic. Niente data,
+   niente virgolette. ------------------------------------------------------ */
+.recensioni-google .recensioni-google-card .recensioni-google-testo {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.recensioni-google .recensioni-google-apri {
+  margin-top: auto;
+}
+
+/* --- Location in mini sezioni (Simone, 12/11/2026): ogni location con una
+   pagina ha la sua foto, la descrizione sempre aperta e il link; quelle senza
+   pagina stanno insieme in fondo. Schede vicine, due per riga. ------------- */
+.lake-location-groups .lake-location-schede,
+.lake-location-groups .lake-location-senza {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lake-location-groups .lake-location-schede {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+  padding-top: clamp(28px, 4vw, 44px);
+}
+
+.lake-location-groups .lake-location-scheda {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40% minmax(0, 1fr);
+  margin: 0;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  background: #fff;
+  color: #424242;
+}
+
+.lake-location-groups .lake-location-scheda-foto {
+  position: relative;
+  min-height: 170px;
+  overflow: hidden;
+  background: #f1efeb;
+}
+
+.lake-location-groups .lake-location-scheda-foto img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lake-location-groups .lake-location-scheda-testo {
+  align-self: center;
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.lake-location-groups .lake-location-schede .lake-location-name,
+.lake-location-groups .lake-location-senza .lake-location-name {
+  margin: 0 0 3px;
+  font-size: 20px;
+  line-height: 1.25;
+  text-transform: none;
+}
+
+.lake-location-groups .lake-location-schede .lake-location-description,
+.lake-location-groups .lake-location-senza .lake-location-description {
+  color: #756d5e;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.lake-location-groups .lake-location-schede .lake-location-blurb {
+  margin: 8px 0 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.lake-location-groups .lake-location-schede .lake-location-link {
+  margin-top: 0;
+}
+
+/* Tutta la scheda porta alla pagina della location. */
+.lake-location-groups .lake-location-schede .lake-location-link::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.lake-location-groups .lake-location-senza {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 18px;
+}
+
+/* Principato di Lucedio, unica location senza link di Matrimoni: la misura di una delle tre schede dei laghi (ondata 1, riga 85.54). */
+@media only screen and (min-width: 781px) {
+  .wedding-locations .lake-location-groups .lake-location-senza li {
+    flex: 0 1 calc((100% - 48px) / 3);
+  }
+}
+
+.lake-location-groups .lake-location-senza li {
+  flex: 1 1 220px;
+  margin: 0;
+  padding: 12px 20px;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  color: #424242;
+  text-align: left;
+}
+
+@media only screen and (max-width: 991px) {
+  .lake-location-groups .lake-location-schede {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .lake-location-groups .lake-location-scheda {
+    grid-template-columns: 34% minmax(0, 1fr);
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .lake-location-groups .lake-location-scheda {
+    grid-template-columns: 104px minmax(0, 1fr);
+  }
+
+  .lake-location-groups .lake-location-scheda-foto {
+    min-height: 0;
+  }
+
+  .lake-location-groups .lake-location-scheda-testo {
+    padding: 12px 14px;
+  }
+
+  .lake-location-groups .lake-location-schede .lake-location-name,
+  .lake-location-groups .lake-location-senza .lake-location-name {
+    font-size: 18px;
+  }
+}
+
+/* Respiro sotto l'ultima fila di location, prima della sezione che segue. */
+.lake-location-groups > ul:last-child {
+  margin-bottom: clamp(36px, 5vw, 64px);
+}
+
+/* Home, computer: Set fotografici a tema (#pg-7-7) come Laghi e Wedding
+   (Simone, 12/11/2026). Via lo spazio sopra il titolo e spazi interni piu'
+   stretti, cosi' il testo resta dentro l'altezza delle foto. */
+@media only screen and (min-width: 992px) {
+  #panel-7-7-2-0 > .panel-widget-style {
+    padding-top: 0 !important;
+  }
+
+  #panel-7-7-2-0 .widget-title {
+    margin-bottom: 20px;
+  }
+
+  #panel-7-7-2-0 .textwidget p {
+    margin-bottom: 14px;
+  }
+}
+
+/* --- Lo studio, "Un team accanto a me" (Simone, 12/11/2026). .riga-titolo-testo:
+   riga senza foto a tutta larghezza, sotto la sezione con la foto. Titolo
+   allineato a sinistra nella colonna sinistra, testo nella colonna destra. --- */
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo {
+  padding-top: 0;
+}
+
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy {
+  max-width: none;
+}
+
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy h2,
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy p.titolo-secondo {
+  text-align: left;
+}
+
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy h2::after,
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy p.titolo-secondo::after {
+  left: 0;
+  transform: none;
+}
+
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .riga-titolo-testo-corpo p {
+  text-align: left;
+}
+
+@media only screen and (min-width: 781px) {
+  .pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(42px, 5vw, 72px);
+    align-items: center;
+  }
+
+  .pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy h2,
+.pagina-servizio .lake-wedding-editorial.riga-titolo-testo .lake-editorial-copy p.titolo-secondo {
+    margin-bottom: 0;
+  }
+
+  .pagina-servizio .lake-wedding-editorial.riga-titolo-testo .riga-titolo-testo-corpo p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* --- Recensioni: nastro continuo e riquadro di lettura, come sul sito Di Nucci
+   (Simone, 12/11/2026). Le classi --pronto, is-loop, is-paused e has-open-review
+   le mette JS/recensioni.js. Senza script resta la riga da scorrere a mano. ---- */
+.recensioni-google--pronto .recensioni-google-track {
+  display: block;
+  overflow: hidden;
+  padding: 2px 0;
+}
+
+.recensioni-google--pronto .recensioni-google-nastro {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.recensioni-google--pronto.is-loop .recensioni-google-nastro {
+  justify-content: flex-start;
+  gap: 0;
+  width: max-content;
+  animation: recensioni-nastro var(--recensioni-durata, 40s) linear infinite;
+  will-change: transform;
+}
+
+/* Nel nastro lo spazio fra le schede e' un margine: le due meta' sono lunghe uguali. */
+.recensioni-google--pronto.is-loop .recensioni-google-card {
+  flex: 0 0 340px;
+  margin-right: 16px;
+}
+
+.recensioni-google--pronto.is-paused .recensioni-google-nastro {
+  animation-play-state: paused;
+}
+
+.recensioni-google--pronto.has-open-review .recensioni-google-nastro {
+  pointer-events: none;
+}
+
+@keyframes recensioni-nastro {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media only screen and (max-width: 780px) {
+  /* Telefono: si trascina col dito, e JS lo fa avanzare da solo. */
+  .recensioni-google--pronto.is-loop .recensioni-google-track {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: none;
+  }
+
+  .recensioni-google--pronto.is-loop .recensioni-google-track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .recensioni-google--pronto.is-loop .recensioni-google-nastro {
+    animation: none;
+  }
+
+  .recensioni-google--pronto.is-loop .recensioni-google-card {
+    flex-basis: min(84vw, 320px);
+  }
+}
+
+/* Riquadro con la recensione intera: si apre sotto la scheda, largo quanto lei. */
+.recensioni-google-reader {
+  position: absolute;
+  z-index: 50;
+  box-sizing: border-box;
+  display: flex;
+  max-width: calc(100vw - 24px);
+  max-height: min(380px, calc(100vh - 24px));
+  padding: 16px 44px 16px 18px;
+  overflow: hidden;
+  border: 1px solid rgba(158, 147, 127, 0.4);
+  background: #fff;
+  box-shadow: 0 18px 36px rgba(66, 66, 66, 0.14);
+  color: #424242;
+  transform-origin: top center;
+  animation: recensioni-apri 220ms ease both;
+}
+
+.recensioni-google-reader[hidden] {
+  display: none;
+}
+
+.recensioni-google-reader-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.recensioni-google-reader p {
+  margin: 0;
+}
+
+.recensioni-google-reader .recensioni-google-stelle {
+  color: #9e937f;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  line-height: 1;
+}
+
+.recensioni-google-reader .recensioni-google-testo {
+  display: block;
+  min-height: 0;
+  padding-right: 6px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: left;
+  scrollbar-width: thin;
+}
+
+.recensioni-google-reader .recensioni-google-chiudi {
+  top: 6px;
+  right: 8px;
+}
+
+@keyframes recensioni-apri {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scaleY(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recensioni-google-reader {
+    animation: none;
+  }
+}
+
+/* --- Domande frequenti: un po' piu' strette del resto della pagina
+   (Simone, 12/11/2026). ---------------------------------------------------- */
+.location-intro-text:has(> .faq-item) {
+  max-width: 960px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media only screen and (min-width: 781px) {
+  .location-intro-text:has(> .faq-item) {
+    width: 86%;
+  }
+}
+
+/* --- Lo studio (Simone, 12/11/2026). Bottone WhatsApp dentro la colonna del
+   testo, fra "Su appuntamento" e "Il parcheggio". ------------------------- */
+.lake-editorial-copy .cta-nel-testo {
+  margin: 24px 0 0;
+  text-align: center;
+}
+
+/* --- Galleria unita alla sezione che la precede (Lo studio, Book e stampe):
+   larga come la sezione, senza la riga e senza lo spazio di una galleria di
+   fine pagina. ------------------------------------------------------------- */
+.lake-wedding-editorial:has(+ .lake-wedding-portfolio.galleria-unita) {
+  padding-bottom: 10px;
+}
+
+/* Stacco fra le righe come nelle altre gallerie del sito (10px). */
+.lake-wedding-portfolio.galleria-unita .tiled-gallery .gallery-row {
+  margin-bottom: 10px;
+}
+
+.lake-wedding-portfolio.galleria-unita {
+  width: min(100% - 40px, 1200px);
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Galleria con la tendina (Lo studio, Book e stampe; Simone, venerdi 27 novembre 2026): su telefono si vede la prima
+   foto, le altre si aprono con «Galleria» (bottone del sito, .lake-wire-link). Da computer la tendina non c'e'. */
+.galleria-tendina {
+  display: none;
+}
+
+@media only screen and (max-width: 780px) {
+  .galleria-unita.con-tendina .galleria-tendina {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  .galleria-unita.con-tendina .galleria-tendina > summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .galleria-unita.con-tendina .galleria-tendina > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .galleria-unita.con-tendina .galleria-tendina > summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin: -4px 0 0 10px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(45deg);
+  }
+
+  .galleria-unita.con-tendina .galleria-tendina[open] > summary::after {
+    margin-top: 4px;
+    transform: rotate(-135deg);
+  }
+
+  .galleria-unita.con-tendina:not(:has(.galleria-tendina[open])) .gallery-row .gallery-group {
+    display: none;
+  }
+
+  .galleria-unita.con-tendina .gallery-row:first-child .gallery-group:first-child {
+    display: contents;
+  }
+}
+
+/* --- Hero (Simone, 12/11/2026): titolo, occhiello e sottotitolo centrati in
+   verticale sulla foto, non piu' in basso. Un velo leggero e uniforme al posto
+   della sfumatura dal basso; sulle foto chiare (classe --chiara, messa pagina
+   per pagina misurando la foto) il velo e' un po' piu' scuro. -------------- */
+body .lake-wedding-hero .lake-wedding-hero-media .lake-wedding-hero-copy {
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+}
+
+body .lake-wedding-hero .lake-wedding-hero-media::after {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+body .lake-wedding-hero--chiara .lake-wedding-hero-media::after {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Hero su telefono a tutta larghezza (Simone, venerdi 27 novembre 2026): in lake-wedding.css era larga 100% meno
+   24-32px e restava poco bordo bianco ai lati. «body» perche' lake-wedding.css si carica dopo questo foglio; la seconda
+   riga vince anche la larghezza propria di Danza (.lake-wedding-page[data-location-page="danza"]). */
+@media only screen and (max-width: 780px) {
+  body .lake-wedding-hero,
+  body .lake-wedding-page[data-location-page] .lake-wedding-hero {
+    width: 100%;
+  }
+}
+
+/* --- Fascia contatti in fondo alla pagina, fra 801 e 1100px (12/11/2026): le due
+   colonne dell'elenco "Esplora" si restringono con la colonna invece di uscire
+   dalla pagina (sbordo fino a 60px a 820px). ------------------------------- */
+@media only screen and (min-width: 801px) and (max-width: 1100px) {
+  .contact-section-band .contact-explore-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  .contact-section-band .contact-explore-list li {
+    min-width: 0;
+  }
+}
+
+/* --- Home, slider in alto (12/11/2026): la freccia "avanti" sta nascosta 50px
+   fuori dal bordo destro e intorno ai 1010px faceva sbordare la pagina di 7px.
+   Si taglia solo in orizzontale. ------------------------------------------ */
+.metaslider .flexslider {
+  overflow-x: clip;
+}
+
+/* Home, telefono (venerdi 27 novembre 2026, Simone): lo slider sotto l'H1 va da bordo a bordo, e l'H1 gli sta
+   un po' piu' vicino (28px invece di 40). Il 40 e' scritto nello style dell'H1 dentro index.html: per questo !important. */
+@media only screen and (max-width: 780px) {
+  #homepage-main-title h1.widget-title {
+    margin-bottom: 28px !important;
+  }
+
+  /* Sul blocco che contiene lo slider: lo slider ha width:100% scritto nel suo style. */
+  #panel-7-0-0-0 {
+    margin-right: calc(50% - 50vw);
+    margin-left: calc(50% - 50vw);
+  }
+}
+
+/* Breadcrumb su una riga sola, mai due (Simone, venerdi 27 novembre 2026): se non ci sta, finisce con i puntini.
+   Prima la casa e il percorso avevano meta' riga ciascuno (col-xs-6) e su telefono il percorso andava su 2-4 righe:
+   ora la casa prende il suo posto e il percorso tutto il resto. Padding e margine di 6px: il contorno del fuoco
+   (offset 4px) non viene tagliato. */
+.container:has(> .text-right > .breadcrumbs) {
+  display: flex;
+  align-items: center;
+}
+
+.container:has(> .text-right > .breadcrumbs)::before,
+.container:has(> .text-right > .breadcrumbs)::after {
+  display: none;
+}
+
+.container:has(> .text-right > .breadcrumbs) > .breadcrumbs {
+  flex: 0 0 auto;
+  width: auto;
+  float: none;
+}
+
+.container:has(> .text-right > .breadcrumbs) > .text-right {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  float: none;
+}
+
+.container > .text-right > .breadcrumbs {
+  overflow: hidden;
+  margin: -6px;
+  padding: 6px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* --- Footer, fra 992 e 1007px (12/11/2026): il contenitore del tema e' largo 970px
+   fissi e con la barra di scorrimento usciva di 8px. Nessun cambio di aspetto:
+   non puo' solo essere piu' largo del footer. ------------------------------ */
+#colophon.site-footer .container {
+  max-width: 100%;
+}
+
+/* --- Galleria unita (Lo studio), fra 781 e 991px (12/11/2026): le righe portano
+   larghezze fisse in pixel e a 991px uscivano dalla pagina di 439px. Stesse
+   regole a flex che lake-wedding.css usa da 992px in su. ------------------ */
+/* 991.98 e non 991: con lo zoom dello schermo la finestra puo' essere larga 991,2px. */
+@media only screen and (min-width: 780.02px) and (max-width: 991.98px) {
+  .lake-wedding-portfolio.galleria-unita .tiled-gallery .gallery-row {
+    display: flex;
+    gap: 4px;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio.galleria-unita .tiled-gallery .gallery-group {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio.galleria-unita .tiled-gallery .tiled-gallery-item,
+  .lake-wedding-portfolio.galleria-unita .tiled-gallery .tiled-gallery-item a {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .lake-wedding-portfolio.galleria-unita .tiled-gallery .tiled-gallery-item img {
+    display: block;
+    float: none;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* --- Navbar su una riga (Simone, 2026-11-12) -----------------------------
+   Express Yourself non va a capo nel sottomenu; Stories resta sulla stessa
+   riga delle altre voci anche con «Set fotografici a tema», piu' lungo di
+   «Collezioni». Sopra i 1200px le voci prendono 10px per lato, come il sito
+   gia' fa sotto i 1200px. --------------------------------------------- */
+@media only screen and (min-width: 1025px) {
+  .site-header #mainnav ul.sub-menu { width: auto; min-width: 180px; }
+  .site-header #mainnav ul.sub-menu a { width: auto; white-space: nowrap; }
+}
+@media only screen and (min-width: 1200px) {
+  .site-header #mainnav > div > ul > li > a { padding: 0 10px; white-space: nowrap; }
+}
+
+/* Matrimoni (wedding.html): il contenuto stava nel contenitore del vecchio tema (.container.content-wrapper), largo 1.100 px;
+   le pagine dei laghi, sue sorelle, sono larghe 1.200. Qui il contenitore lascia passare la larghezza piena e decidono i
+   .lake-wedding-container di ogni sezione, come nei laghi (ondata 1, riga 85.53, mercoledi 25 novembre 2026). */
+.content-wrapper.container:has(.wedding-editorial) {
+  width: 100%;
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.content-wrapper.container:has(.wedding-editorial) > .row {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* Fra le recensioni e le domande c'erano 155 px di bianco: il padding sotto le recensioni più quello sopra le domande.
+   Sopra le domande resta il valore già usato nel foglio per gli stacchi (ondata 1, riga 85.62, mercoledi 25 novembre 2026). */
+.recensioni-google + .location-intro {
+  padding-top: clamp(28px, 4vw, 44px);
+}
+
+/* Ondata 2 (mercoledi 25 novembre 2026). «Su appuntamento» sotto il bottone WhatsApp, una volta per pagina (righe 85.35, 02.116):
+   l'occhiello del sito, nel colore che ha su fondo chiaro (.location-hero--text, location-page.css). */
+.lake-wedding-cta .lake-wedding-eyebrow {
+  margin: 14px 0 0;
+  color: #817561;
+}
+
+/* Frase sotto il titolo delle schede quando il titolo e' un H2 (Famiglia): come la frase di «Due laghi, due atmosfere» in Matrimoni. */
+.location-nearby > h2 + p {
+  max-width: 720px;
+  margin: 0 auto 28px;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* Gallerie delle pagine dei servizi, da 992 px: le foto tengono le loro proporzioni. Il ritaglio a 3:2 delle location
+   (lake-wedding.css, caricato dopo questo foglio: per questo .location-page anche qui) lasciava buchi bianchi sotto le foto verticali (Maternity, Famiglia, Bambini: riga 85.38).
+   Con [width] vince anche su img[width="461"] di lake-wedding.css, che rendeva verticali le foto orizzontali 461x307 e lasciava
+   il buco nella galleria Christmas di Set fotografici a tema (revisore, cose gia' segnalate). */
+@media only screen and (min-width: 992px) {
+  .pagina-servizio.location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img,
+  .pagina-servizio.location-page .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item img[width] {
+    aspect-ratio: auto;
+  }
+}
+
+/* Spazio sotto le domande delle pagine dei servizi: come le sezioni dei laghi (riga 85.41). */
+.pagina-servizio .location-intro:has(.faq-item) {
+  padding-bottom: clamp(52px, 6vw, 76px);
+}
+
+/* I riquadri grigi delle foto che mancano: la proporzione sta qui e non piu' scritta nel tag (riga 04.20). */
+.segnaposto-foto {
+  aspect-ratio: 3 / 2;
+}
+
+/* Lo studio sotto i 781 px. La foto della porta (file largo 600 px) non si allarga oltre il file (riga 85.24); galleria
+   unita e recensioni con gli stessi margini del contenitore del sito (riga 85.25). */
+@media only screen and (max-width: 780px) {
+  .pagina-servizio [aria-labelledby="studio-s3-title"] .lake-editorial-media {
+    max-width: 600px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .lake-wedding-portfolio.galleria-unita,
+  .recensioni-google {
+    width: min(100% - 32px, 1200px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .lake-wedding-portfolio.galleria-unita,
+  .recensioni-google {
+    width: min(100% - 24px, 1200px);
+  }
+}
+
+/* Ondata 3 (mercoledi 25 novembre 2026). Sezioni di solo testo: il titolo resta sopra il suo testo. In location-page.css il corpo
+   e' una colonna flex dove ogni h2 ha order 1 e i paragrafi senza classe 0, quindi passavano davanti ai titoli (riga 85.28). */
+.lake-wedding-page .location-intro.testo-solo .location-intro-body > h2 {
+  order: 0;
+}
+
+/* Set fotografici a tema: i nomi dei cinque set (h3) come il titolo secondo «Da regalare» (h2.titolo-secondo), valori letti
+   dal browser in Bambini; prima prendevano il titolo del vecchio tema, 600 e 32 px (riga 85.98). */
+.pagina-servizio .lake-editorial-copy h3 {
+  position: relative;
+  margin: 36px 0 26px;
+  padding-bottom: 12px;
+  color: #9e937f;
+  font-family: Montserrat, sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 25px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pagina-servizio .lake-editorial-copy h3::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 34px;
+  height: 1px;
+  background: #9e937f;
+  transform: translateX(-50%);
+}
+
+/* Hero di Pulcino e di Set fotografici a tema sul telefono: il viso resta nel riquadro (riga 85.97). */
+.lake-wedding-page[data-location-page="collezione-pulcino"] .lake-wedding-hero-image {
+  object-position: 15% 50%;
+}
+
+.lake-wedding-page[data-location-page="collezioni"] .lake-wedding-hero-image {
+  object-position: 18% 50%;
+}
+
+/* Gallerie delle pagine dei servizi, da 992 px: le righe che nel vecchio sito erano piu' strette e centrate (justify-content
+   scritto nella riga) non si allargano a tutta la colonna: una foto sola non diventa alta 1.800 px (Set a tema, Rockstar: riga 85.103). */
+@media only screen and (min-width: 992px) {
+  .pagina-servizio.location-page .lake-wedding-portfolio .tiled-gallery .gallery-row[style*="justify-content"] > .gallery-group {
+    /* JS/lazy-gallery-fix.js scrive nel tag flex: <larghezza> 1 0px per far riempire la riga: qui serve !important. */
+    flex: 0 1 auto !important;
+  }
+}
+
+/* Ondata 4 (mercoledi 25 novembre 2026). Sezione contatti: titolo e riga vanno a capo in modo pari (riga 85.74). */
+.cta-contatti-frase,
+.cta-contatti-riga {
+  text-wrap: balance;
+}
+
+/* «Leggi tutta» delle recensioni: area da toccare alta 44 px senza muovere il testo (riga 85.125). */
+.recensioni-google-apri {
+  padding: 12px 0;
+  margin: -12px 0;
+}
+
+/* Modulo di Contatti: il testo della privacy parte subito dopo il quadratino (riga 85.163). */
+.modulo-contatti .modulo-contatti-privacy label {
+  flex: 1;
+  text-align: left;
+}
+
+/* Il video sotto il testo di apertura (Express Yourself, Buono regalo): lo stacco fra paragrafi di Lo studio (riga 85.130). */
+.pagina-servizio .wp-video {
+  margin-top: 32px;
+}
+
+/* Express Yourself: il video sta accanto al testo, come le foto delle altre righe; niente stacco sopra. */
+.pagina-servizio .lake-editorial-media .wp-video {
+  margin-top: 0;
+}
+
+/* Buono regalo, i link ai set affiancati e che vanno a capo: i valori della lista di link di Matrimoni (wedding-editorial.css, riga 85.153). */
+.pagina-servizio .lake-location-links-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Buono regalo: la testa della bambina resta nella foto, sopra il titolo (riga 85.149, risposta 7 di Simone). */
+.lake-wedding-page[data-location-page="explosion-box"] .lake-wedding-hero-image {
+  object-position: 50% 12%;
+}
+
+/* Ondata 5 (mercoledi 25 novembre 2026). Home, blocchi Fototessere e Buono regalo: la foto ritagliata in verticale come le foto di Danza.
+   Prima lo stile era scritto nel tag dell'immagine; ora sta qui, e il tag ha la classe delle foto di Danza (righe 10.27 e 10.31). */
+#panel-7-13-0-0 .so-widget-image,
+#panel-7-14-1-0 .so-widget-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* Fra 481 e 780 px la colonna e' larga quasi 700 px: con il ritaglio 2:3 la foto dello studio (1200 x 800) sarebbe ingrandita;
+   li' resta intera (Simone, giovedi' 26 novembre 2026: niente foto sgranate). */
+@media only screen and (min-width: 481px) and (max-width: 780px) {
+  #panel-7-13-0-0 .so-widget-image,
+  #panel-7-14-1-0 .so-widget-image {
+    aspect-ratio: auto;
+  }
+}
+
+/* Fuoco da tastiera visibile sul menu, sul breadcrumb, sulle icone social a lato, sui link del contenuto delle pagine del vecchio tema (home: bottoni dei blocchi, location, feed;
+   terzo giro del revisore), sulla fascia in fondo e sulla riga del copyright (revisore di fine costruzione, punto 8,
+   giovedi' 26 novembre 2026): lo stesso contorno dei link delle pagine (lake-wedding.css, .lake-wedding-page a:focus-visible)
+   e, sul fondo scuro della fascia, quello del bottone della sezione contatti (.cta-contatti-link:focus-visible).
+   Le mappe sono di Google: quando hanno il fuoco, il segno lo disegna la mappa stessa. */
+#mainnav a:focus-visible,
+#responsive-menu-container a:focus-visible,
+.site-logo a:focus-visible,
+.breadcrumbs a:focus-visible,
+#social-left a:focus-visible,
+#content a:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: 4px;
+}
+
+.contact-section-band a:focus-visible,
+#colophon.site-footer a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+/* Una foto non si mostra piu' grande del suo file (Simone, giovedi' 26 novembre 2026). Danza: la foto in cima e' larga
+   1000 px e nella pagina non c'e' un'altra foto orizzontale abbastanza grande (Famiglia ora ha una foto grande della pagina); la testata resta sotto 1,1 volte il file
+   (1080 x 720 px) invece di 1240 x 820. */
+.lake-wedding-page[data-location-page="danza"] .lake-wedding-hero {
+  width: min(100% - 40px, 1080px);
+}
+
+.lake-wedding-page[data-location-page="danza"] .lake-wedding-hero-media {
+  min-height: clamp(500px, 68vw, 720px);
+}
+
+/* Hero di Matrimoni (IT e EN, page-id-20): foto del Parco Le Cicogne, una location dell'entroterra nominata nella pagina; sul telefono gli sposi, a sinistra, restano nel riquadro (Simone, venerdì 27 novembre 2026). */
+.page-id-20 .lake-wedding-hero-image {
+  object-position: 25% 50%;
+}
+
+/* Recensioni senza spazio vuoto (Simone, venerdì 27 novembre 2026, strada A): ogni scheda e' alta quanto il suo testo
+   e le schede si allineano in alto; «Leggi tutta» sta subito sotto il testo. Il testo resta su due righe al massimo,
+   quindi nessuna scheda supera l'altezza massima di prima. Vale su tutte le pagine con le recensioni, IT ed EN. */
+.recensioni-google .recensioni-google-track,
+.recensioni-google--pronto .recensioni-google-nastro {
+  align-items: flex-start;
+}
+
+.recensioni-google .recensioni-google-apri {
+  margin-top: 0;
+}
+
+/* Pagine dei due laghi, fascia «Valuta anche…» (27/11/2026, chiesto da Simone): foto dell'altro lago a tutta larghezza dietro il testo,
+   velata come la sezione contatti (.contatti-cta), con titolo, filetto e bottone in versione chiara. Orta mostra l'Isola dei Pescatori
+   (Lago Maggiore, originale da 3000 px portato a 2400), Maggiore mostra l'Isola di San Giulio vista dal Leon d'Oro
+   (Lago d'Orta, 1600 px: la foto del lago d'Orta piu' grande senza persone in primo piano). */
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink {
+  background-position: center 42%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.lake-wedding-page[data-lake-page="orta"] .lake-wedding-crosslink {
+  background-image: linear-gradient(rgba(28, 28, 28, 0.5), rgba(28, 28, 28, 0.5)), url("../asset/wp-content/uploads/2026/08/verbano/matrimonio-lago-maggiore-isola-dei-pescatori-fascia.jpg");
+  background-position: center 40%;
+}
+
+.lake-wedding-page[data-lake-page="maggiore"] .lake-wedding-crosslink {
+  background-image: linear-gradient(rgba(28, 28, 28, 0.5), rgba(28, 28, 28, 0.5)), url("../asset/wp-content/uploads/2026/08/leon-doro/matrimonio-lago-d-orta-leon-doro-01.jpg");
+  background-position: center 48%;
+}
+
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink h2 {
+  color: #fff;
+}
+
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink .lake-crosslink-divider {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink .lake-wire-link {
+  border-color: #fff;
+  color: #fff;
+}
+
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink .lake-wire-link:hover,
+.lake-wedding-page[data-lake-page] .lake-wedding-crosslink .lake-wire-link:focus-visible {
+  background: #fff;
+  color: #1c1c1c;
+}
+
+/* --- Testimonianze Express Yourself (Simone, 27/11/2026): non sono recensioni
+   Google, quindi niente stelle; sotto il nome la variante del servizio. --- */
+.recensioni-google-variante {
+  font-size: 12px;
+  line-height: 1.3;
+  color: #817561;
+}
+
+/* --- Testo piu grande (Simone, venerdi 27/11/2026): il testo normale da 13 a 15 px.
+   Solo il testo: i titoli restano come sono. --- */
+body {
+  font-size: 15px;
+}
+
+/* --- Bottoni a filo della home su telefono (Simone, venerdi 27/11/2026): con il testo a 15 px
+   «Lo studio fotografico a Briga Novarese »» e gli altri lasciavano la » da sola sotto.
+   Ai lati lo spazio dei due bottoni dei laghi della stessa home (1.25em); se il testo
+   non sta su una riga va a capo in due righe pari. --- */
+@media only screen and (max-width: 780px) {
+  .so-widget-sow-button-wire-fbf402bdc8ef .ow-button-base a {
+    padding-left: 1.25em;
+    padding-right: 1.25em;
+    text-wrap: balance;
+  }
+}
+
+/* --- Testo delle pagine a 15 px (Simone, venerdi 27/11/2026): i testi dentro la
+   pagina che erano fra 11 e 14 px passano a 15 px. Restano come prima menu, testata,
+   briciole, lingue, fascia dei contatti in fondo, footer e banner dei cookie:
+   per loro la misura che prima ereditavano da body (13 px) torna uguale.
+   «html body» davanti serve a vincere sui fogli delle pagine, caricati dopo. --- */
+:where(.header-clone, #masthead, #responsive-menu-container, .language-switcher,
+  .breadcrumbs, .contact-section-band, #colophon) {
+  font-size: 13px;
+}
+html body .cta-contatti-occhiello,
+html body .cta-contatti-link,
+html body .lake-wedding-eyebrow,
+html body .lake-wire-link,
+html body .location-map-link,
+html body .location-nearby-distance,
+html body .lake-wedding-page .location-nearby-list:has(.location-nearby-foto) .location-nearby-card .location-nearby-distance,
+html body .location-nearby > h2 + p,
+html body .pagina-servizio .lake-editorial-copy p,
+html body .pagina-servizio .lake-editorial-copy li,
+html body .lake-wedding-page[data-lake-page] .lake-editorial-copy p,
+html body .lake-wedding-page[data-lake-page] .faq-item p,
+html body .faq-item .faq-risposta p,
+html body .recensioni-google-n,
+html body .recensioni-google .recensioni-google-link,
+html body .recensioni-google-nome,
+html body .recensioni-google .recensioni-google-card .recensioni-google-testo,
+html body .recensioni-google-apri,
+html body .recensioni-google-variante,
+html body .lake-location-groups .lake-location-schede .lake-location-description,
+html body .lake-location-groups .lake-location-schede .lake-location-blurb,
+html body .lake-location-groups .lake-location-senza .lake-location-description,
+html body .lake-location-link,
+html body .wedding-editorial .lake-story-kicker,
+html body .wedding-editorial .lake-story-copy p:not(.lake-story-kicker),
+html body .wedding-editorial .wedding-team p,
+html body .wedding-editorial .lake-location-links p,
+html body .lake-location-links p,
+html body .home-preferred-locations__title,
+html body .modulo-contatti label,
+html body .roll-button,
+html body #sb_instagram .sbi_follow_btn a,
+html body #wbars .iub_content :is(p, li, ul, strong, em, a, span, label, dd, dt, td):not(:is(h1, h2, h3, h4, h5, h6) *) {
+  font-size: 15px;
+}
+
+/* --- H2 piu piccoli (Simone, venerdi 27/11/2026): al massimo 2 righe e piu vicini
+   al testo a 15 px. 20 px sul telefono, 24 px da 768 px. Fuori i titoli che sono
+   gia piccoli (titolo-secondo, «Altri servizi», Esplora, privacy, cookie) e il titolo
+   della fascia dei contatti in fondo. --- */
+h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2) {
+  font-size: 20px;
+  line-height: 1.25;
+}
+@media (min-width: 768px) {
+  h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2) {
+    font-size: 24px;
+  }
+}
+
+/* --- Fascia «Valuta anche…» dei due laghi su telefono (Simone, sabato 28/11/2026):
+   il titolo prende anche 12 px del margine del riquadro per lato, cosi a 375 px sta
+   su 2 righe senza cambiare parole ne misura. Il bottone sotto resta com'era. --- */
+@media (max-width: 767px) {
+  .lake-wedding-page[data-lake-page] .lake-wedding-crosslink h2 {
+    margin-right: -12px;
+    margin-left: -12px;
+  }
+}
