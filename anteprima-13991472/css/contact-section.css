@@ -2499,3 +2499,14 @@ h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline,
     margin-left: -12px;
   }
 }
+
+/* --- Lo studio, «I servizi dello studio» (Simone, domenica 29/11/2026): tolto il Buono
+   regalo le schede sono 5; da computer, dove stanno su due colonne, l'ultima scheda sola
+   va al centro, larga come le altre. Su telefono (una colonna) non cambia niente. --- */
+@media only screen and (min-width: 781px) {
+  .lake-wedding-page .location-nearby[aria-labelledby="studio-nearby-title"] .location-nearby-list > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 40px) / 2);
+  }
+}
