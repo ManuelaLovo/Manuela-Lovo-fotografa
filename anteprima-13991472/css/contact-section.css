@@ -2478,13 +2478,14 @@ html body #wbars .iub_content :is(p, li, ul, strong, em, a, span, label, dd, dt,
 /* --- H2 piu piccoli (Simone, venerdi 27/11/2026): al massimo 2 righe e piu vicini
    al testo a 15 px. 20 px sul telefono, 24 px da 768 px. Fuori i titoli che sono
    gia piccoli (titolo-secondo, «Altri servizi», Esplora, privacy, cookie) e il titolo
-   della fascia dei contatti in fondo. --- */
-h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2) {
+   della fascia dei contatti in fondo. Fuori anche la frase della banda dei contatti, che in
+   Lo studio e' un H2 (Simone, domenica 29/11/2026) e resta grande come nelle altre pagine. --- */
+h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2, .cta-contatti-frase) {
   font-size: 20px;
   line-height: 1.25;
 }
 @media (min-width: 768px) {
-  h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2) {
+  h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline, .contact-explore-title, .iub_content h2, .contact-section-band h2, .cta-contatti-frase) {
     font-size: 24px;
   }
 }
