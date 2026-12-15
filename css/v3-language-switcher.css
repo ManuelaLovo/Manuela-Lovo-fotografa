@@ -1,0 +1,106 @@
+/* Language selector shared by every page. */
+
+/* Stile preso dal selettore del sito HS Agency (chi-siamo/profilo.css): contenitore a pillola, voci a pillola, lingua attiva su fondo bianco.
+   Colori: sabbia chiara già in uso (#f1efeb) e testo #424242 del sito. */
+.language-switcher {
+  position: fixed;
+  top: 10px;
+  right: 12px;
+  z-index: 100001;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 0;
+  border-radius: 999px;
+  background: #f1efeb;
+}
+
+.language-switcher button {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  gap: 6px;
+  padding: 4px 9px !important;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #424242;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  box-shadow: none;
+  transition: background-color 0.1s ease-out;
+}
+
+.language-switcher button:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.language-switcher button[aria-pressed="true"] {
+  background: #fff;
+}
+
+.language-switcher .flag {
+  display: block;
+  flex: 0 0 auto;
+  width: 18px;
+  height: 13px;
+  border-radius: 2px;
+  background-size: 100% 100%;
+}
+
+.language-switcher .lang-code {
+  display: block;
+}
+
+.language-switcher .flag-it { background: linear-gradient(90deg, #009246 0 33.33%, #fff 33.33% 66.66%, #ce2b37 66.66%); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }
+.language-switcher .flag-en { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' preserveAspectRatio='none'%3E%3CclipPath id='c'%3E%3Cpath d='M0 0v30h60V0z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Cpath d='M0 0v30h60V0z' fill='%23012169'/%3E%3Cpath d='M0 0l60 30m0-30L0 30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0 0l60 30m0-30L0 30' stroke='%23C8102E' stroke-width='3'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23C8102E' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E"); }
+
+/* Il fuoco da tastiera: il bottone ha border:0 e nessuno stato di fuoco
+   proprio, quindi finora non si vedeva dove si era. Stesso outline gia in
+   uso in lake-wedding.css. */
+.language-switcher button:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: -3px;
+}
+
+/* Sotto i 1200px compare il pulsante del menu (fino a mercoledì 25 novembre 2026 era 991px): 75x75, top:15px, left:20px.
+   Le bandierine a left:12px gli finivano sopra, e con z-index 100001 contro
+   99999 nella zona di sovrapposizione il tocco lo prendevano loro. Passano
+   in alto a destra, incolonnate: lì non c'è né il pulsante del menu (finisce
+   a 95px) né il logo (finisce a 249px), qualunque larghezza prenda il bottone.
+   L'area toccabile sale a 44px di altezza.
+   overflow:visible perché se il padding del tema vince sul padding:0 della
+   regola base il contenuto esce dal riquadro del bottone: nasconderlo
+   vorrebbe dire una bandiera invisibile. Il testo per gli screen reader resta
+   nascosto da .screen-reader-text, non da questo overflow.
+   Lo z-index scende sotto il pannello del menu (99998): prima gli restava
+   sopra e ne copriva le prime lettere del titolo. */
+@media (max-width: 1199px) {
+  .language-switcher {
+    top: 8px;
+    right: 8px;
+    left: auto;
+    z-index: 99997;
+  }
+
+  .language-switcher button {
+    gap: 5px;
+    padding: 4px 7px !important;
+  }
+
+  /* Stessa misura che sul computer (come HS Agency). L'area toccabile da 44px
+     sta in un riquadro invisibile attorno a ogni voce, senza ingrandire la pillola. */
+  .language-switcher button::after {
+    content: "";
+    position: absolute;
+    top: -8px;
+    right: -1px;
+    bottom: -8px;
+    left: -1px;
+  }
+}
