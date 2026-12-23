@@ -827,3 +827,49 @@ body.lake-wedding-page-shell:not(.location-page-shell) .lake-location-groups:has
 body.lake-wedding-page-shell:not(.location-page-shell) .lake-location-groups > .lake-location-section:last-child {
   padding-bottom: clamp(26px, 3vw, 38px);
 }
+
+/* Solo telefono, solo le pagine italiane non ancora online (Simone, mercoledi
+   16 dicembre 2026: «x mobile, da tutte le eyebrow in hero togli il punto e la
+   parte dopo / tutti i cta di meta' pagina devono stare 2 righe ed essere piu'
+   snelli»). Le pagine si riconoscono dalla classe page-id del body, piu'
+   lang="it" per lasciare fuori le inglesi, che hanno gli stessi numeri:
+   Contatti 30; Famiglia, Battesimo, Fototessere 22; Danza 24; Bambini 375;
+   Maternity 412; Set a tema 1155; Cuoco pasticcione, Divano nel bosco,
+   Pulcino 1672; Natale 1676; Rockstar 1678; Express Yourself 1897.
+   Le pagine gia' online (Lo studio 18, Matrimoni 20, laghi e location senza
+   page-id) restano come sono.
+   1. Riga sopra il titolo: si vede solo «Manuela Lovo Fotografa». Il testo
+      della pagina resta nel codice (carattere a 0) e il nome lo scrive il
+      ::before, con la misura e la spaziatura di prima (15px, 0.18em).
+   2. Bottoni nel corpo della pagina: al massimo 2 righe a 375px anche con la
+      frase piu' lunga (Famiglia), carattere sempre a 15px; si stringono
+      spaziatura delle lettere, interlinea e spazio interno. L'altezza minima
+      di 44px di .lake-wire-link resta. */
+@media only screen and (max-width: 780px) {
+  html[lang="it"] body:is(.page-id-22, .page-id-24, .page-id-30, .page-id-375, .page-id-412, .page-id-1155, .page-id-1672, .page-id-1676, .page-id-1678, .page-id-1897) .lake-wedding-hero .lake-wedding-eyebrow {
+    font-size: 0;
+  }
+
+  html[lang="it"] body:is(.page-id-22, .page-id-24, .page-id-30, .page-id-375, .page-id-412, .page-id-1155, .page-id-1672, .page-id-1676, .page-id-1678, .page-id-1897) .lake-wedding-hero .lake-wedding-eyebrow::before {
+    content: "Manuela Lovo Fotografa";
+    font-size: 15px;
+    letter-spacing: 0.18em;
+  }
+
+  html[lang="it"] body:is(.page-id-22, .page-id-24, .page-id-30, .page-id-375, .page-id-412, .page-id-1155, .page-id-1672, .page-id-1676, .page-id-1678, .page-id-1897) .lake-wedding-cta {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  html[lang="it"] body:is(.page-id-22, .page-id-24, .page-id-30, .page-id-375, .page-id-412, .page-id-1155, .page-id-1672, .page-id-1676, .page-id-1678, .page-id-1897) a.lake-wire-link {
+    gap: 6px;
+    padding: 6px 8px;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+  }
+
+  html[lang="it"] body:is(.page-id-22, .page-id-24, .page-id-30, .page-id-375, .page-id-412, .page-id-1155, .page-id-1672, .page-id-1676, .page-id-1678, .page-id-1897) .lake-wedding-cta-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
