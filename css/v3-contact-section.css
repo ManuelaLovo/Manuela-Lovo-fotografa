@@ -2522,3 +2522,28 @@ h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline,
     width: calc((100% - 40px) / 2);
   }
 }
+
+/* Gallerie sul telefono: le foto verticali vanno a due a due (Simone, mercoledi' 23 dicembre 2026). La classe e l'ordine (order) li ha
+   ogni foto nella pagina; da computer non cambiano niente. */
+@media only screen and (max-width: 780px) {
+  .lake-wedding-portfolio .tiled-gallery .gallery-group.images-1 .tiled-gallery-item.foto-verticale {
+    grid-column: auto;
+  }
+
+  .lake-wedding-portfolio .tiled-gallery .tiled-gallery-item.foto-verticale img {
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+  }
+}
+
+/* Due foto verticali affiancate nella riga di testo e foto, anche sul telefono (Bambini; Simone, mercoledi' 23 dicembre 2026). */
+.lake-wedding-page .lake-editorial-media.foto-affiancate {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.lake-wedding-page .foto-affiancate .lake-editorial-image {
+  aspect-ratio: 2 / 3;
+  margin-top: 0;
+}
