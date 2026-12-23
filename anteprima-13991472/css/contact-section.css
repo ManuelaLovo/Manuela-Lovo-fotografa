@@ -2336,13 +2336,15 @@ body .lake-wedding-hero--chiara .lake-wedding-hero-media::after {
   outline-offset: 4px;
 }
 
-/* Una foto non si mostra piu' grande del suo file (Simone, giovedi' 26 novembre 2026). Danza: la foto in cima e' larga
-   1000 px e nella pagina non c'e' un'altra foto orizzontale abbastanza grande (Famiglia ora ha una foto grande della pagina); la testata resta sotto 1,1 volte il file
-   (1080 x 720 px) invece di 1240 x 820. */
+/* Una foto non si mostra piu' grande del suo file (Simone, giovedi' 26 novembre 2026). Danza e Famiglia: la foto in cima e' larga
+   1000 px; la testata resta sotto 1,1 volte il file (1080 x 720 px) invece di 1240 x 820. Famiglia: foto B scelta da Simone,
+   mercoledi' 16 dicembre 2026, al posto della foto di Gravidanza; solo italiano (l'inglese resta com'e'). */
+html[lang="it"] .lake-wedding-page[data-location-page="famiglia"] .lake-wedding-hero,
 .lake-wedding-page[data-location-page="danza"] .lake-wedding-hero {
   width: min(100% - 40px, 1080px);
 }
 
+html[lang="it"] .lake-wedding-page[data-location-page="famiglia"] .lake-wedding-hero-media,
 .lake-wedding-page[data-location-page="danza"] .lake-wedding-hero-media {
   min-height: clamp(500px, 68vw, 720px);
 }
@@ -2505,6 +2507,18 @@ h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline,
    va al centro, larga come le altre. Su telefono (una colonna) non cambia niente. --- */
 @media only screen and (min-width: 781px) {
   .lake-wedding-page .location-nearby[aria-labelledby="studio-nearby-title"] .location-nearby-list > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 40px) / 2);
+  }
+}
+
+/* --- Famiglia, Bambini e Gravidanza, solo italiano (primo giro di correzioni, martedi' 15/12/2026): la stessa regola di
+   Lo studio qui sopra. Le schede sono 3 e da computer la terza restava sola a sinistra: va al centro, larga come le altre.
+   Le pagine inglesi hanno gli stessi id ma restano come sono (Simone, 15/12/2026: l'inglese resta com'e').
+   Battesimo aggiunto mercoledi' 16/12/2026 (Simone: «porta al centro quella sotto come nelle altre pagine»). --- */
+@media only screen and (min-width: 781px) {
+  html[lang="it"] .lake-wedding-page .location-nearby:is([aria-labelledby="famiglia-nearby-title"], [aria-labelledby="bambini-nearby-title"], [aria-labelledby="gravidanza-nearby-title"], [aria-labelledby="battesimo-nearby-title"]) .location-nearby-list > li:last-child:nth-child(odd) {
     grid-column: 1 / -1;
     justify-self: center;
     width: calc((100% - 40px) / 2);
