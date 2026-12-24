@@ -2547,3 +2547,57 @@ h2:not(#iubenda-cs-title, .titolo-secondo, .location-nearby-title, .gb-headline,
   aspect-ratio: 2 / 3;
   margin-top: 0;
 }
+
+/* Famiglia, «Cosa riceverete dopo il servizio»: tre foto dei book in fila. Sotto il testo; da telefono la foto grande viene dopo i book
+   (Simone, giovedi' 24 dicembre 2026). */
+.lake-wedding-page .foto-book {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.lake-wedding-page .foto-book .lake-editorial-image {
+  aspect-ratio: 1 / 1;
+  margin-top: 0;
+}
+
+@media only screen and (min-width: 781px) {
+  .pagina-servizio .lake-wedding-editorial.con-book {
+    row-gap: 22px;
+  }
+
+  .pagina-servizio .con-book .lake-editorial-media {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .pagina-servizio .con-book .lake-editorial-copy {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+  }
+
+  .lake-wedding-page.pagina-servizio .con-book .lake-editorial-copy h2 {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+  }
+
+  .pagina-servizio .con-book .foto-book {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+  }
+}
+
+@media only screen and (max-width: 780px) {
+  .lake-wedding-page .con-book .foto-book {
+    order: 2;
+    grid-row: 2;
+  }
+
+  .lake-wedding-page .con-book .lake-editorial-media {
+    order: 3;
+    grid-row: 3;
+    margin-top: -24px;
+  }
+}
