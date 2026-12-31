@@ -1,0 +1,191 @@
+/* Foto in scorrimento (Simone, giovedi' 31 dicembre 2026: «al massimo le metti in scorrimento sulla foto»). Set fotografici a tema.
+   L'altezza e' fissa: aggiungere una foto non allunga la pagina. Si scorre col dito, con le frecce e da tastiera (JS/scorri-foto.js).
+   Senza script restano le foto da scorrere a mano. Colori del sito. */
+.lake-wedding-page .scorri-foto {
+  position: relative;
+}
+
+.scorri-foto .scorri-foto-nastro {
+  display: flex !important;
+  gap: 4px;
+  margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.scorri-foto .scorri-foto-nastro::-webkit-scrollbar {
+  display: none;
+}
+
+.scorri-foto .scorri-foto-nastro:focus-visible,
+.scorri-foto .scorri-foto-freccia:focus-visible {
+  outline: 2px solid #817561;
+  outline-offset: 2px;
+}
+
+.scorri-foto .scorri-foto-freccia {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #fff;
+  border-radius: 0;
+  background: #9e937f; /* il taupe del sito */
+  color: #fff;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .scorri-foto .scorri-foto-freccia:hover {
+    border-color: #9e937f;
+    background: #fff;
+    color: #9e937f;
+  }
+}
+
+.scorri-foto .scorri-foto-freccia[aria-disabled="true"]:not(:focus-visible) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scorri-foto .scorri-foto-freccia svg {
+  width: 24px;
+  height: 24px;
+}
+
+.scorri-foto .scorri-foto-prima { left: 8px; }
+.scorri-foto .scorri-foto-dopo { right: 8px; }
+
+/* Da computer la griglia lascia qualche punto in piu' sotto l'ultima riga: la striscia sta alla stessa distanza delle altre righe. */
+@media only screen and (min-width: 992px) {
+  .lake-wedding-portfolio .scorri-foto--riga {
+    margin-top: -4px;
+  }
+}
+
+/* Da computer le frecce stanno piu' dentro: sul bordo ci sono le icone fisse di Facebook, Instagram e «torna su». */
+@media only screen and (min-width: 781px) {
+  .scorri-foto .scorri-foto-prima { left: 56px; }
+  .scorri-foto .scorri-foto-dopo { right: 56px; }
+  .scorri-foto--sezione .scorri-foto-prima { left: 16px; }
+  .scorri-foto--sezione .scorri-foto-dopo { right: 40px; }
+}
+
+/* Accanto al testo: due verticali alla volta, come «foto-affiancate»; una orizzontale prende tutto il riquadro. */
+.scorri-foto--sezione .scorri-foto-nastro {
+  gap: 12px;
+  scroll-snap-type: x mandatory;
+}
+
+.lake-wedding-page .scorri-foto--sezione .lake-editorial-image {
+  flex: 0 0 calc((100% - 12px) / 2);
+  width: calc((100% - 12px) / 2);
+  height: auto;
+  margin: 0;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* Ci si ferma solo dove le foto si vedono intere. */
+.lake-wedding-page .scorri-foto--sezione .lake-editorial-image[data-fermata] {
+  scroll-snap-align: start;
+}
+
+.lake-wedding-page .scorri-foto--sezione .lake-editorial-image.scorri-foto-larga {
+  flex-basis: 100%;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  align-self: stretch;
+}
+
+/* In fondo alla galleria: una riga alta sempre uguale, ogni foto con le sue proporzioni. */
+.lake-wedding-portfolio .tiled-gallery:has(+ .scorri-foto--riga) {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.lake-wedding-portfolio .scorri-foto--riga {
+  margin-top: 4px;
+}
+
+.pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item {
+  /* mobile.css mette larghezza e altezza con !important: qui serve lo stesso */
+  flex: 0 0 auto;
+  float: none;
+  width: auto !important;
+  height: 340px !important;
+  margin: 0 !important;
+  scroll-snap-align: start;
+}
+
+.pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item a {
+  display: block;
+  width: auto !important;
+  height: 100% !important;
+}
+
+.pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item img[width] {
+  display: block;
+  width: auto !important;
+  max-width: none !important;
+  height: 100% !important;
+  margin: 0 !important;
+  object-fit: cover;
+}
+
+.scorri-foto--riga img.verticale { aspect-ratio: 2 / 3 !important; }
+.scorri-foto--riga img.orizzontale { aspect-ratio: 3 / 2 !important; }
+
+/* Telefono e tablet: due righe, cosi' ogni tocco di freccia mostra piu' foto. Un'orizzontale prende 9 parti, una verticale 4. */
+@media only screen and (max-width: 780px) {
+  .lake-wedding-portfolio .scorri-foto--riga {
+    --alta: 200px;
+  }
+
+  .lake-wedding-page .lake-wedding-portfolio .scorri-foto--riga .scorri-foto-nastro {
+    display: grid !important;
+    grid-template-rows: repeat(2, var(--alta));
+    grid-template-columns: none;
+    grid-auto-columns: calc(var(--alta) / 6);
+    grid-auto-flow: column dense;
+    gap: 4px 0;
+  }
+
+  .pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item {
+    grid-column: span 9;
+    height: 100% !important;
+    padding-right: 4px;
+  }
+
+  .pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item.verticale {
+    grid-column: span 4;
+  }
+
+  /* chiude la riga piu' corta, cosi' la fine e' pari */
+  .pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item[data-chiude] {
+    grid-column: span var(--parti);
+  }
+
+  .pagina-servizio.location-page .lake-wedding-portfolio .scorri-foto--riga .tiled-gallery .tiled-gallery-item img[width] {
+    width: 100% !important;
+    aspect-ratio: auto !important;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .lake-wedding-portfolio .scorri-foto--riga {
+    --alta: 130px;
+  }
+}
