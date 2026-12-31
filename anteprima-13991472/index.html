@@ -6,38 +6,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bozze del sito | Manuela Lovo Fotografa</title>
   <link rel="icon" href="asset/wp-content/uploads/2018/03/cropped-manuela-lovo-fotografa-icon-1-32x32.png" sizes="32x32">
-  <link rel="icon" href="asset/wp-content/uploads/2018/03/cropped-manuela-lovo-fotografa-icon-1-192x192.png" sizes="192x192">
-  <script>WebFontConfig={google:{families:["Montserrat:400,600"]},classes:false,events:false,timeout:1500};</script>
-  <script src="JS/webfont.js" async></script>
-  <link media="all" href="css/lake-wedding.css" rel="stylesheet">
-  <link media="all" href="css/location-page.css" rel="stylesheet">
   <style>
-    body{margin:0;font-family:Montserrat,sans-serif}
-    .bozze-elenco{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:min(100%,420px);margin:0 auto;padding:clamp(44px,5vw,64px) 0 clamp(52px,6vw,76px);list-style:none}
-    .bozze-elenco .lake-wire-link{display:flex;width:100%}
-    body .lake-wedding-hero .lake-wedding-hero-copy h1{font-size:22px;letter-spacing:.12em;line-height:1.3;margin-bottom:14px}
-    body .lake-wedding-hero .lake-wedding-hero-copy .lake-wedding-subtitle{font-size:13px;line-height:1.7;max-width:440px;margin-left:auto;margin-right:auto}
+    html,body{margin:0;background:#fff}
+    iframe{display:block;width:100%;height:100vh;border:0}
+    iframe+iframe{border-top:28px solid #9e937f}
   </style>
 </head>
-<body class="lake-wedding-page-shell">
-  <main class="lake-wedding-page">
-    <section class="lake-wedding-hero location-hero--text">
-      <div class="lake-wedding-container">
-        <div class="lake-wedding-hero-copy">
-          <h1>Bozze del sito</h1>
-          <p class="lake-wedding-subtitle">Sotto ci sono dei rapidi bottoni alle pagine nuove, &egrave; facilmente navigabile anche per tornare indietro. Quando hai 5 minuti dagli un&rsquo;occhiata, alla tua approvazione le mando online.</p>
-        </div>
-      </div>
-    </section>
-    <div class="lake-wedding-container">
-      <nav aria-label="Pagine in bozza">
-        <ul class="bozze-elenco">
-          <li><a class="lake-wire-link" href="servizio-fotografico-gravidanza-briga-novarese.html">Maternity</a></li>
-          <li><a class="lake-wire-link" href="servizio-fotografico-danza-briga-novarese.html">Danza</a></li>
-          <li><a class="lake-wire-link" href="set-fotografici-a-tema-briga-novarese.html">Set fotografici a tema</a></li>
-        </ul>
-      </nav>
-    </div>
-  </main>
+<body>
+  <iframe title="Maternity" src="servizio-fotografico-gravidanza-briga-novarese.html"></iframe>
+  <iframe title="Danza" src="servizio-fotografico-danza-briga-novarese.html"></iframe>
+  <iframe title="Set fotografici a tema" src="set-fotografici-a-tema-briga-novarese.html"></iframe>
+  <script>
+    // Le tre bozze intere, una sotto l'altra: ogni riquadro prende l'altezza della sua pagina.
+    (function () {
+      var riquadri = [].slice.call(document.querySelectorAll('iframe')), largo = 0;
+      function misura(f) {
+        var d = f.contentDocument, h = d && d.querySelector('.lake-wedding-hero');
+        if (!h || !d.body) return;
+        // La foto in cima si misura con l'altezza dello schermo, poi resta ferma.
+        if (f.dataset.largo !== String(innerWidth)) {
+          f.dataset.largo = innerWidth;
+          f.style.height = innerHeight + 'px';
+          h.style.removeProperty('height'); h.style.removeProperty('min-height');
+          var a = h.offsetHeight + 'px';
+          h.style.setProperty('height', a, 'important'); h.style.setProperty('min-height', a, 'important');
+        }
+        var alto = Math.ceil(d.body.getBoundingClientRect().height);
+        if (Math.abs(alto - f.clientHeight) > 1) f.style.height = alto + (f.previousElementSibling ? 28 : 0) + 'px';
+      }
+      function prepara(f) {
+        var d = f.contentDocument;
+        if (!d || !d.head || f.dataset.pronto) return;
+        f.dataset.pronto = '1';
+        var s = d.createElement('style');
+        s.textContent = 'html,body{overflow-y:hidden!important}#iubenda-cs-banner,.go-top,.iubenda-tp-btn{display:none!important}a{cursor:default}';
+        d.head.appendChild(s);
+        // Si guardano e basta: nessun collegamento porta via dalla bozza. Le frecce delle foto funzionano.
+        f.contentWindow.addEventListener('click', function (e) {
+          if (e.target.closest('a,.language-switcher')) { e.preventDefault(); e.stopImmediatePropagation(); }
+        }, true);
+        misura(f);
+      }
+      riquadri.forEach(function (f) {
+        f.addEventListener('load', function () { prepara(f); });
+        if (f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.URL !== 'about:blank') prepara(f);
+      });
+      setInterval(function () { riquadri.forEach(function (f) { if (f.dataset.pronto) misura(f); }); }, 700);
+    }());
+  </script>
 </body>
 </html>
